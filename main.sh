@@ -5,8 +5,8 @@ REPO_URL="https://github.com/username0136/rom-dump"
 SRC="$HOME/rom-dump"
 
 # revanced prebuilts
-YT_URL="https://github.com/PixelLineage/rv/releases/download/6/youtube-morphe-module-v21.28.208-all.zip"
-YTMUSIC_URL="https://github.com/PixelLineage/rv/releases/download/6/music-morphe-module-v9.30.53-arm64-v8a.zip"
+YT_URL="https://github.com/PixelLineage/rv/releases/download/7/youtube-morphe-module-v21.35.448-all.zip"
+YTMUSIC_URL="https://github.com/PixelLineage/rv/releases/download/7/music-morphe-module-v9.35.54-arm64-v8a.zip"
 
 # git identity
 git config --global user.email "quick@disroot.org"
